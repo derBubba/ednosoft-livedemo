@@ -1,0 +1,8 @@
+streamlit
+pandas
+fpdf
+pypdf
+streamlit-drawable-canvas
+streamlit-calendar
+google-generativeai
+openpyxl
